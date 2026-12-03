@@ -1,21 +1,20 @@
-from pathlib import Path
+# 1. Read the input: one ID per line, as a list
+with open("input.txt") as f:
+    lines = f.read().splitlines()
 
-INPUT = Path(__file__).parent / "input.txt"
+# 2. Empty tally sheet
+counts = {}
 
+# 3. Go through every ID and tally it
+for line in lines:
+    if line not in counts:     # first time seeing this ID?
+        counts[line] = 0       # write it on the sheet
+    counts[line] += 1          # add a mark
 
-def parse(text):
-    return text.strip().splitlines()
+# 4. Sort the IDs by how many marks they have, most first
+top = sorted(counts, key=counts.get, reverse=True)
 
+# 5. Multiply the top three IDs (int() turns text into numbers)
+answer = int(top[0]) * int(top[1]) * int(top[2])
 
-def part1(data):
-    return None
-
-
-def part2(data):
-    return None
-
-
-if __name__ == "__main__":
-    data = parse(INPUT.read_text())
-    print("Part 1:", part1(data))
-    print("Part 2:", part2(data))
+print("Part 1:", answer)
