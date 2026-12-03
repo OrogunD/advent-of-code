@@ -1,0 +1,16 @@
+# Puzzle inputs and text must not be published
+input.txt
+input*.txt
+puzzle.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
