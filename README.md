@@ -11,7 +11,7 @@ Puzzle text and inputs are not included, as the creator asks. To run a solution,
 | Day | Puzzle | Part 1 | Part 2 | Notes |
 |-----|--------|:------:|:------:|-------|
 | 01 | [Link](https://adventofcode.com/2026/day/1) | ✅ | ✅ | [Write-up](2026/day01/README.md) |
-| 02 | [Link](https://adventofcode.com/2026/day/2) | | | |
+| 02 | [Link](https://adventofcode.com/2026/day/2) | ✅ | ✅ | [Write-up](2026/day02/README.md) |
 | 03 | [Link](https://adventofcode.com/2026/day/3) | | | |
 | 04 | [Link](https://adventofcode.com/2026/day/4) | | | |
 | 05 | [Link](https://adventofcode.com/2026/day/5) | | | |
