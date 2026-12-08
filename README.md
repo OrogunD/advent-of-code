@@ -12,7 +12,7 @@ Puzzle text and inputs are not included, as the creator asks. To run a solution,
 |-----|--------|:------:|:------:|-------|
 | 01 | [Link](https://adventofcode.com/2026/day/1) | ✅ | ✅ | [Write-up](2026/day01/README.md) |
 | 02 | [Link](https://adventofcode.com/2026/day/2) | ✅ | ✅ | [Write-up](2026/day02/README.md) |
-| 03 | [Link](https://adventofcode.com/2026/day/3) | | | |
+| 03 | [Link](https://adventofcode.com/2026/day/3) | ✅ | ✅ | [Write-up](2026/day03/README.md) |
 | 04 | [Link](https://adventofcode.com/2026/day/4) | | | |
 | 05 | [Link](https://adventofcode.com/2026/day/5) | | | |
 | 06 | [Link](https://adventofcode.com/2026/day/6) | | | |
